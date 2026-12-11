@@ -6,7 +6,7 @@
     "(C) Copyright IBM Corp. 2023 All Rights Reserved.",
     "US Government Users Restricted Rights - Use, duplication or disclosure restricted by GSA ADP Schedule Contract with IBM Corp. "
   ],
-  "lastUpdated": "2026-12-09T15:08:14+00:00",
+  "lastUpdated": "2026-12-11T11:26:49+00:00",
   "kernelLevels": {
     "3.10.0-1160.81.1": {
       "status": "Compatible",
@@ -14845,6 +14845,17 @@
           "testedVrmf": "9.2.0.46",
           "drbdKmod": "kmod-drbd-9.2.15_5.14.0_570.12.1-1",
           "minVrmf": "9.2.0.0"
+        }
+      },
+      "status": "Compatible",
+      "comments": ""
+    },
+    "6.12.0-55.124.1": {
+      "compatibleMqVRMs": {
+        "10.0.x": {
+          "testedVrmf": "10.0.1.0",
+          "drbdKmod": "kmod-drbd-9.3.3+ptf.28.g6c10a1e64888_6.12.0_55.9.1-1",
+          "minVrmf": "10.0.1.0"
         }
       },
       "status": "Compatible",
